@@ -25,11 +25,11 @@ load_dotenv()
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
-TOKEN = os.getenv('9241306173:AAHXBlyDVh30F26toBB2c3PomAAVy_OgpWA')
-OWNER_ID_STR = os.getenv('8709893303')
-ADMIN_ID_STR = os.getenv('8709893303')
-YOUR_USERNAME = os.getenv('@ahmadxdev1')
-UPDATE_CHANNEL = os.getenv('https://t.me/+ytoK_NDADOZmMTg8')
+TOKEN = os.getenv('BOT_TOKEN')
+OWNER_ID_STR = os.getenv('OWNER_ID')
+ADMIN_ID_STR = os.getenv('ADMIN_ID')
+YOUR_USERNAME = os.getenv('YOUR_USERNAME')
+UPDATE_CHANNEL = os.getenv('UPDATE_CHANNEL')
 
 if not TOKEN:
     logger.error("BOT_TOKEN not found in environment variables!")
